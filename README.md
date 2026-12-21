@@ -4,8 +4,6 @@ Rivendell is the last holy house, storing the greatest surviving collection of E
 
 ### Immich Setup 
 
-[Documentation](https://docs.immich.app/overview/quick-start/)
-
 Created a separate volume on my home ubuntu server
 
 ```shell
@@ -31,3 +29,5 @@ sudo mkdir -p /srv/immich/library /srv/immich/postgres
 df -h /srv/immich
 ```
 
+Configure immich docker setup by following this
+[Documentation](https://docs.immich.app/overview/quick-start/)
