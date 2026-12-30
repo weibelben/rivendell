@@ -2,6 +2,8 @@
 
 Rivendell is the last holy house, storing the greatest surviving collection of Elven and Dúnedain records in the Third Age. It also backs up all the photos I take on my phone.
 
+**Maintenance of this was moved to https://github.com/weibelben/nebuchadnezzar/tree/main/immich**
+
 ### Immich Setup 
 
 Created a separate volume on my home ubuntu server
